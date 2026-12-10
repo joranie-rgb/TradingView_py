@@ -110,3 +110,8 @@ The [November 21 follow-up](LIVE_DELIVERY_2026-11-21.md) records November 19–2
 logs including a V7.5.3 long-target exit and refreshed LSM SHORT trigger timestamp.
 LSM SHORT message/receipt is not established by that timestamp; LSM LONG is
 pending. New-event channel/latency and complete-history limits remain unverified.
+
+The [December 10 entry timing comparison](ENTRY_TIMING_2026-12-10.md) records
+the historical Strategy Tester runs separately from alert delivery. It covers
+two MNQ1! one-minute windows, buy/sell results, next-bar fills, and one- versus
+four-tick slippage. The released three-bar baseline stays in place.
