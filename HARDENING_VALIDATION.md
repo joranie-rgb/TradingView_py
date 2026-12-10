@@ -227,3 +227,11 @@ receipt remain unverified. LSM LONG is pending. New-event channel receipt,
 latency, November 18 09:59 lifecycle, complete history, exhaustive paths and
 external reconciliation remain unverified. Earlier pending wording is historical
 for the specific newly observed long-target log example.
+
+The [December 10 entry timing comparison](tests/hosted/ENTRY_TIMING_2026-12-10.md)
+records buy and sell results for two non-overlapping V7.5.3 MNQ1! one-minute
+windows. The fixed 0.5 ATR cap improved combined net P&L by $99.50 in the first
+window and reduced it by $231.50 in the separate window at one tick of slippage.
+The cap also underperformed at four ticks. Next-bar and bar-close report
+aggregates matched in the separate window. Individual fills were not reconciled.
+The released three-bar baseline stays in place.
